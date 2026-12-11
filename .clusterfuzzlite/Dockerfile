@@ -2,7 +2,7 @@
 # The base image ships Jazzer.js + the compile_javascript_fuzzer helper.
 # Pinned by digest (was :latest) for reproducible builds; Dependabot (docker
 # ecosystem, /.clusterfuzzlite) bumps the digest so it does not go stale.
-FROM gcr.io/oss-fuzz-base/base-builder-javascript@sha256:fff2fe5f532ffcd3fcea7c54cc1db18951b364b64aa37c415348ce8ba17cde34
+FROM gcr.io/oss-fuzz-base/base-builder-javascript@sha256:89c2f37b55310c38b96c82b67929e2ef616b3b6ffddc0e62a000e6a4c8cf4697
 
 # Copy the whole repo: the fuzz target (tools/iam-blast-radius/tests/fuzz) imports
 # the shipped engine (content/) and CLI adapter (cli/) by relative path, so both
